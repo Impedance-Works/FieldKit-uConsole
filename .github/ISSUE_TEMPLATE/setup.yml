@@ -1,0 +1,15 @@
+name: Tell us what you test
+description: What you build, and what you would use Fieldkit with.
+body:
+  - type: textarea
+    id: product
+    attributes:
+      label: What do you build, and which standards do you test to?
+      description: Issues are public, so leave out private product details.
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: What hardware do you have?
+      description: uConsole module, radio board, antennas, probes.

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private feedback
+    url: https://impedance.works/contact/
+    about: Send us a message that is not public.
