@@ -1,0 +1,6 @@
+# Example only: made-up numbers for a short cable
+# freq_mhz,db
+30,0.3
+100,0.6
+300,1.1
+1000,2.2

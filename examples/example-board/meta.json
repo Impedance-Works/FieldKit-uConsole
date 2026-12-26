@@ -1,0 +1,22 @@
+{
+  "eut": "Example board",
+  "timestamp": "2026-12-26T03:33:11.722803058+00:00",
+  "profile": "cispr32-b-rad",
+  "profile_name": "CISPR 32 Class B radiated",
+  "source": "Simulator",
+  "gain_db": 30.0,
+  "distance_m": 3.0,
+  "margin_db": 6.0,
+  "transducer": "none",
+  "cable": "none",
+  "sweeps": 11,
+  "uncalibrated": false,
+  "verdict": "FAIL",
+  "worst_delta_db": 6.007488250732422,
+  "gps": null,
+  "host": "uconsole",
+  "polarisation": "H",
+  "detector": "max-hold",
+  "project": null,
+  "rbw_hz": 100000.0
+}
