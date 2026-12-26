@@ -193,6 +193,33 @@ Fieldkit is our software. The hardware is made by other people, who do not endor
 
 ## Credits
 
+Fieldkit stands on open-source work by other people. Thank you to all of them. They do not endorse Fieldkit.
+
+These programs do the radio work behind many of the apps:
+
+| Project | What Fieldkit uses it for | Licence |
+|---|---|---|
+| [rtl-sdr](https://github.com/osmocom/rtl-sdr) | Reading the RTL-SDR | GPL-2.0 |
+| [HackRF tools](https://github.com/greatscottgadgets/hackrf) | Sweeping with the HackRF One | GPL-2.0 |
+| [rtl_433](https://github.com/merbanan/rtl_433) | Decoding sensors and remotes | GPL-2.0 |
+| [Dire Wolf](https://github.com/wb2osz/direwolf) | APRS and amateur satellite packets | GPL-2.0 |
+| [readsb](https://github.com/wiedehopf/readsb) | Aircraft | GPL-3.0 |
+| [rtl-ais](https://github.com/dgiardini/rtl-ais) | Ships | GPL-2.0 |
+| [welle.io](https://github.com/AlbrechtL/welle.io) | DAB+ radio | GPL-2.0 |
+| [SatDump](https://github.com/SatDump/SatDump) | Weather satellite pictures | GPL-3.0 |
+| [RS](https://github.com/rs1729/RS) by rs1729 | Weather balloons | GPL-3.0 |
+
+Data comes from:
+
+- **Maps:** [Protomaps](https://protomaps.com), with map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+- **Satellites:** [CelesTrak](https://celestrak.org) and [SatNOGS DB](https://db.satnogs.org)
+- **Aircraft details:** [adsbdb](https://www.adsbdb.com)
+- **Weather:** the Australian [Bureau of Meteorology](http://www.bom.gov.au)
+
+Fieldkit itself is written in Rust, with [egui](https://github.com/emilk/egui) for its screens.
+
+Something missing or wrong here? [Tell us](../../issues/new/choose) and we will fix it.
+
 uConsole photo by [Masahiko OHKUBO](https://commons.wikimedia.org/w/index.php?curid=170291609), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). We put a Fieldkit screen in it. ClockworkPi makes the uConsole and does not endorse Fieldkit.
 
 Made by [Impedance Works](https://impedance.works/?from=github).
