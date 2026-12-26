@@ -5,12 +5,13 @@
 <h1 align="center">Fieldkit</h1>
 
 <p align="center">
-  <b>EMC pre-compliance software for the uConsole.</b><br>
-  Scan your board at your own bench, and fix the likely problems before you pay for lab time.
+  <b>An EMC and radio toolkit for the uConsole.</b><br>
+  Scan your board before you pay for lab time, then use the same radio for much more.
 </p>
 
 <p align="center">
   <a href="https://impedance.works/fieldkit/?from=github">Website</a> ·
+  <a href="#the-apps">Apps</a> ·
   <a href="docs/README.md">Guides</a> ·
   <a href="examples/README.md">Example report</a> ·
   <a href="CONTRIBUTING.md">Help out</a>
@@ -20,7 +21,98 @@
 > **Coming soon.** There is nothing to download here yet, but you can read the guides and see an example report.
 > Watch this repository to hear about the first release: **Watch > Custom > Releases**.
 
-## What it does
+## The apps
+
+<img src="images/fk-home.webp" alt="The Fieldkit home screen, with six folders of apps" width="100%">
+
+Fieldkit starts as a full-screen launcher that you drive with the gamepad. The EMC tools come first, and the rest put the same radio to work when you are away from the bench.
+
+| The Sky folder | The Hunt & survey folder |
+|:---:|:---:|
+| <img src="images/fk-sky.webp" alt="The Sky folder, showing ADS-B, Sky now, Satellites and Weather sat" width="420"> | <img src="images/fk-hunt.webp" alt="The Hunt and survey folder, showing Foxhunt, Site survey, Coverage and Wi-Fi scan" width="420"> |
+| **ISM survey** | **Joulescope** |
+| <img src="images/fk-ism.webp" alt="How busy each 2.4 GHz Wi-Fi channel is, over a waterfall" width="420"> | <img src="images/fk-joulescope.webp" alt="Live current, voltage and power from a Joulescope" width="420"> |
+
+The ISM survey and Joulescope screens use simulated data.
+
+### EMC Toolkit
+
+| App | What it does | Needs |
+|---|---|---|
+| **Pre-scan** | Sweeps your product against a limit line | Radio, antenna |
+| **Standards planner** | Lists the tests a product is likely to face in each market | |
+| **Near-field probe** | Finds where on a board the noise comes from | Radio, probe |
+| **Spectrum** | Shows a live spectrum and waterfall | Radio |
+| **Harmonic finder** | Matches peaks to the clocks on your board | |
+| **EMC calculator** | Works out units, field strength, filters, resonance and traces | |
+| **RF timelapse** | Records a band for hours, so you can scrub back through it | Radio |
+| **Soak test** | Sweeps for hours and logs each time something goes over the limit | Radio |
+| **Serial** | Opens a USB serial console for bringing up a board | USB serial adapter |
+| **Joulescope** | Measures current, voltage, power and energy | Joulescope |
+| **Reports** | Opens your saved scans and reports | |
+| **Instruments** | Keeps your antennas, probes, LISNs and their calibration | |
+| **Signal generator** | Sends a test tone. For shielded rooms and bands you are licensed to use. | HackRF One |
+
+### Sky
+
+| App | What it does | Needs |
+|---|---|---|
+| **ADS-B** | Shows aircraft overhead on a live radar | Radio |
+| **Sky now** | Shows the sun, moon, twilight and the next good satellite pass | |
+| **Satellites** | Lists passes and shows where to point | |
+| **Weather sat** | Receives weather pictures from Meteor-M satellites | Radio |
+| **Amateur sats** | Decodes telemetry from amateur cubesats | Radio |
+| **Sondes** | Tracks weather balloons and predicts where they land | Radio |
+| **SSTV** | Receives slow-scan TV pictures, mostly from the ISS | Radio |
+
+### Listen
+
+| App | What it does | Needs |
+|---|---|---|
+| **FM radio** | Plays FM broadcast stations | Radio |
+| **DAB+ radio** | Plays digital radio stations | Radio |
+| **Scanner** | Scans UHF CB, airband and marine channels | Radio |
+| **RF Explorer** | Finds what is on the air from 24 MHz to 1.7 GHz, and plays it | Radio |
+
+### Decode
+
+| App | What it does | Needs |
+|---|---|---|
+| **RF decoder** | Decodes nearby weather stations, sensors and remotes | Radio |
+| **Ships** | Shows ships nearby on a live AIS radar | Radio |
+| **APRS** | Puts amateur stations, weather and balloons on a map | Radio |
+| **LoRa sniff** | Lists LoRa packets nearby. It reads the headers and does not decrypt anything. | LoRa |
+
+### Hunt & survey
+
+| App | What it does | Needs |
+|---|---|---|
+| **Foxhunt** | Helps you walk to a transmitter by its signal strength | Radio |
+| **Site survey** | Logs radio levels on a map while you walk | Radio, GPS |
+| **Coverage** | Maps LoRaWAN (The Things Network) and 4G coverage | LoRa, radio, GPS |
+| **Wi-Fi scan** | Shows Wi-Fi networks, crowded channels and nearby Bluetooth | |
+| **ISM survey** | Shows how busy the Wi-Fi, Bluetooth and ISM bands are, up to 6 GHz | HackRF One |
+| **Trackers** | Spots Bluetooth trackers that stay with you | |
+
+### Everyday
+
+| App | What it does | Needs |
+|---|---|---|
+| **Mesh** | Sends and reads Meshtastic messages, and lists nodes | LoRa |
+| **Nav** | Shows an offline map with your position and waypoints | GPS |
+| **Trip** | Shows speed and distance, and saves GPX tracks | GPS |
+| **Field log** | Keeps notes with the time, the place and what the kit was doing | |
+| **Weather** | Shows forecast, rain radar and local sensors | Internet |
+| **UniFi Protect** | Shows your cameras, and brings one up when it sees motion | UniFi Protect |
+| **Browser** | A web browser you can drive with the gamepad | Internet |
+| **Agents** | Shows your terminal and coding agent sessions | |
+| **Imager** | Writes Pi, Linux and Windows images to USB sticks and SD cards | USB drive |
+
+**Radio** means the RTL-SDR on the radio board. The same board has the LoRa radio and GPS.
+
+Some apps are set up for Australia first: the forecast and rain radar, and the default APRS and DAB+ channels.
+
+## EMC pre-compliance
 
 | Plan the tests | Scan the board |
 |:---:|:---:|
